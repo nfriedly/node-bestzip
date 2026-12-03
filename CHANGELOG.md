@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [Unreleased]
 
+## [4.0.5](https://github.com/nfriedly/node-bestzip/releases/tag/v4.0.5) - 2026-12-03
+
+### Changed
+
+- Bumped glob dependency due to CVE-2026-137196/[GHSA-qxr8-q827-836c](https://github.com/advisories/GHSA-qxr8-q827-836c) ([#117](https://github.com/nfriedly/node-bestzip/issues/117))
+
 ## [4.0.4](https://github.com/nfriedly/node-bestzip/releases/tag/v4.0.4) - 2026-11-19
 
 ### Fixed
